@@ -58,7 +58,7 @@ npx http-server
 ## 部署
 
 本项目已部署到 GitHub Pages，访问地址：
-https://zirel.github.io/todo-list-app/
+https://zirel-doit.github.io/todo-list-app/
 
 ## 使用说明
 
